@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-16T15:54:10 IST" name="Default suite" finished-at="2026-11-16T15:54:24 IST" duration-ms="13261">
+  <suite started-at="2026-12-05T21:21:48 IST" name="Default suite" finished-at="2026-12-05T21:22:38 IST" duration-ms="49563">
     <groups>
       <group name="cucumber">
         <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumberOptions.TestngTestRunner@343570b7]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2026-11-16T15:54:10 IST" name="Default test" finished-at="2026-11-16T15:54:24 IST" duration-ms="13261">
+    <test started-at="2026-12-05T21:21:48 IST" name="Default test" finished-at="2026-12-05T21:22:38 IST" duration-ms="49563">
       <class name="cucumberOptions.TestngTestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:cucumberOptions.TestngTestRunner@343570b7]" started-at="2026-11-16T15:54:11 IST" name="setUpClass" finished-at="2026-11-16T15:54:12 IST" duration-ms="1172" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:cucumberOptions.TestngTestRunner@343570b7]" started-at="2026-12-05T21:21:49 IST" name="setUpClass" finished-at="2026-12-05T21:21:51 IST" duration-ms="2591" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@5e65afb6]]>
+                <![CDATA[org.testng.TestRunner@4ac86d6a]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumberOptions.TestngTestRunner@343570b7]" started-at="2026-11-16T15:54:12 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-16T15:54:24 IST" duration-ms="11792" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumberOptions.TestngTestRunner@343570b7]" started-at="2026-12-05T21:21:51 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-05T21:22:37 IST" duration-ms="45548" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -34,10 +34,26 @@
               </value>
             </param>
           </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Title is not matching expected [Rahul Shetty Academy | QA Automation, Playwright, AI Testing & Online Training] but found [SDET, QA Automation & AI Testing Courses | Rahul Shetty Academy]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Title is not matching expected [Rahul Shetty Academy | QA Automation, Playwright, AI Testing & Online Training] but found [SDET, QA Automation & AI Testing Courses | Rahul Shetty Academy]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at stepDefinitions.StepDef_rs.assert_navigated_to_homepage(StepDef_rs.java:67)
+at ✽.assert navigated to homepage(file:///C:/Users/Admin/eclipse-workspace_2026/jenkins_16-11-2026/src/test/java/features/All_Process.feature:17)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:cucumberOptions.TestngTestRunner@343570b7]" started-at="2026-11-16T15:54:24 IST" name="tearDownClass" finished-at="2026-11-16T15:54:24 IST" duration-ms="157" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:cucumberOptions.TestngTestRunner@343570b7]" started-at="2026-12-05T21:22:37 IST" name="tearDownClass" finished-at="2026-12-05T21:22:38 IST" duration-ms="1250" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->
