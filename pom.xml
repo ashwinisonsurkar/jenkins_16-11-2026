@@ -42,11 +42,11 @@
     <version>7.32.0</version>
 </dependency>
 <!-- https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-edge-driver -->
-<dependency>
+<!--<dependency>
     <groupId>org.seleniumhq.selenium</groupId>
     <artifactId>selenium-edge-driver</artifactId>
     <version>4.38.0</version>
-</dependency>
+</dependency>-->
 
 
 
