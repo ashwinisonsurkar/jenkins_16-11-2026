@@ -1,6 +1,7 @@
 package hooks;
 
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
 import io.cucumber.java.After;
 import io.cucumber.java.Before;
@@ -36,7 +37,8 @@ public class Hooks {
         System.out.println("Opening browser...");
        // driver = new ChromeDriver();
        // driver.manage().window().maximize();
-    	webDriver = new EdgeDriver();
+        webDriver = new ChromeDriver();
+    	//webDriver = new EdgeDriver();
         webDriver.manage().window().maximize();
         webDriver.manage().deleteAllCookies(); // clear state before each scenario
     }
